@@ -1,0 +1,28 @@
+# Lokal installierte FFmpeg-Werkzeuge
+ffmpeg
+ffmpeg.exe
+ffmpeg-*.exe
+ffprobe
+ffprobe.exe
+ffplay
+ffplay.exe
+
+# Blender-Projekte, Sicherungen und Proxys
+*.blend
+*.blend[0-9]*
+BL_proxy/
+blendcache_*/
+
+# Aufnahmen, Musik und fertige Videos
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.opus
+*.m4a
+*.aac
